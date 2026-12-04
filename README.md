@@ -19,8 +19,9 @@ My name is **Mezba Faisal**.
 - Executive Magistrate  
 
 ### 📈 **Business**  
-- MEZX
+- MezX
 - M
+- j
 - F
 - B
 - M
