@@ -13,9 +13,6 @@ My name is **Mezba Faisal**.
 - Data Architect
 - Quantitative Researcher
 
-### **Competitive Data Contest**  
-- Kaggler
-
 ### 💼 **Finance & Accounting**  
 - Chartered Accountant (CA)  
 - Certified Management Accountant (CMA)
@@ -30,7 +27,10 @@ My name is **Mezba Faisal**.
 - S
 
 ### 🏆 **Competitive Programming**  
-- Ranked in the Top 50 Globally on [LeetCode](https://leetcode.com/u/mezbafaisal/)  
+- Ranked in the Top 50 Globally on [LeetCode](https://leetcode.com/u/mezbafaisal/)
+
+### **Competitive Data Contest**  
+- Kaggler
 
 ### 📊 **Data**  
 - Grandmaster on [Kaggle](https://www.kaggle.com/mezbafaisal)  
