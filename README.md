@@ -29,7 +29,7 @@ My name is **Mezba Faisal**.
 ### 🏆 **Competitive Programming**  
 - Ranked in the Top 50 Globally on [LeetCode](https://leetcode.com/u/mezbafaisal/)
 
-### **Competitive Data Contest**  
+### ⚔️ **Competitive Data Contest**  
 - Kaggler
 
 ### 📊 **Data**  
