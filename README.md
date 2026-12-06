@@ -1,4 +1,4 @@
-# Bachelor's in MIS | Software Engineer | CA
+# Data Engineer and Architect | Chartered Accountant | Quantitative Researcher
 # Assalamu Alaikum Everyone 👋  
 
 My name is **Mezba Faisal**.
@@ -22,9 +22,6 @@ My name is **Mezba Faisal**.
 - [MezX](https://mezx.org/)  
 - M
 - j
-- F
-- B
-- M
 - S
 
 ### 🏆 **Competitive Programming**  
