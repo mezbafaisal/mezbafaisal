@@ -1,4 +1,4 @@
-# Data Engineer and Architect | Chartered Accountant | Quantitative Researcher | Cybersecurity
+# Data Engineer and Architect | Chartered Accountant | Quantitative Researcher
 # Assalamu Alaikum Everyone 👋  
 
 My name is **Mezba Faisal**.
@@ -12,7 +12,6 @@ My name is **Mezba Faisal**.
 - Data Engineer
 - Data Architect
 - Quantitative Researcher
-- Cybersecurity
 
 ### 💼 **Finance & Accounting**  
 - Chartered Accountant (CA)  
