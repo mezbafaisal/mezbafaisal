@@ -5,13 +5,16 @@ My name is **Mezba Faisal**.
 
 ### 🎓 **Academia**  
 - Bachelor's in Management Information Systems
-- Academic researcher
+- Data researcher
 
 ### 🔧 **Tech & Engineering**  
 - Data Analyst
 - Data Engineer
 - Data Architect
 - Quantitative Researcher
+
+### **Competitive Data Contest**  
+- Kaggler
 
 ### 💼 **Finance & Accounting**  
 - Chartered Accountant (CA)  
